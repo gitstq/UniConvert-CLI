@@ -1,0 +1,24 @@
+# UniConvert-CLI Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+Pillow>=9.0.0
+pypdf>=3.0.0
+PyYAML>=6.0
+
+# Optional dependencies for enhanced functionality
+# Uncomment if needed:
+
+# Document conversion (requires system installation)
+# pandoc (install via: apt-get install pandoc / brew install pandoc)
+# libreoffice (install via: apt-get install libreoffice / brew install libreoffice)
+
+# Audio/Video conversion (requires system installation)
+# ffmpeg (install via: apt-get install ffmpeg / brew install ffmpeg)
+
+# Development dependencies (install with: pip install -e ".[dev]")
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0
